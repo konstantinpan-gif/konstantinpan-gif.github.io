@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Konstantin Pan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">Konstantin Pan</a>
+      <ul>
+        <li><a class="link" href="index.html">Home</a></li>
+        <li><a class="link" href="about.html">About</a></li>
+        <li><a class="link active" href="projects.html">Projects</a></li>
+        <li><a class="link" href="cv.html">CV</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Projects</h1>
+    <p class="lead">Two pieces of my own work from GEN1203 Business Computer and AI Applications. Click a picture to see it full size.</p>
+
+    <div class="section projects">
+      <article class="card project">
+        <a href="project1.png"><img src="project1.png" alt="Table and column chart of Q1 2026 revenue by branch and month"></a>
+        <span class="label">Assignment 1 &middot; Excel</span>
+        <h3>Cleaning a messy sales export</h3>
+        <p><strong>Question:</strong> Which branch of an electronics store earned the most in Q1 2026, and how did sales change by month?</p>
+        <p><strong>What I did:</strong> I cleaned a messy export of 94 orders (11 problems, like extra spaces, text dates and hand-typed totals), added helper columns with MONTH, LEFT and MID, and built a summary table and chart with SUMIFS.</p>
+        <p><strong>What I found:</strong> Revenue was 59.2 million KZT, Shymkent was the strongest branch (34.5%), and the export's own total was 54,900 KZT too low because of one typo.</p>
+      </article>
+
+      <article class="card project">
+        <a href="project2.png"><img src="project2.png" alt="Audit table comparing Gemini's answers with my own Excel answers"></a>
+        <span class="label">Assignment 2 &middot; Excel + AI</span>
+        <h3>Checking an AI analyst</h3>
+        <p><strong>Question:</strong> Can a manager trust Gemini's answers about Q3 sales?</p>
+        <p><strong>What I did:</strong> I asked Gemini five questions, then calculated every answer myself in Excel with INDEX/MATCH, TRIM, COUNTIF and SUMIFS and compared the results.</p>
+        <p><strong>What I found:</strong> Gemini's total was 105,000 KZT too high because it counted two duplicate orders and missed an order with a hidden space in its code, and it did not mention any of these problems.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Konstantin Pan &middot; GEN1203 Business Computer and AI Applications, KIMEP University
+  </footer>
+</body>
+</html>

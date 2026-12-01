@@ -1,0 +1,193 @@
+/* ===== One look for all pages ===== */
+:root {
+  --bg: #f6f2ea;        /* warm paper */
+  --ink: #1d2b28;       /* main text */
+  --green: #1f4d43;     /* main colour */
+  --accent: #c8553d;    /* highlight colour */
+  --card: #ffffff;
+  --line: #ddd5c7;
+  --muted: #5d6b67;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-weight: 400;
+  color: var(--green);
+  line-height: 1.2;
+  margin: 0 0 0.5em;
+}
+h1 { font-size: 2.6rem; }
+h2 { font-size: 1.8rem; }
+h3 { font-size: 1.3rem; }
+
+a { color: var(--accent); }
+img { max-width: 100%; height: auto; display: block; }
+
+/* ===== Menu (same on every page) ===== */
+.site-header {
+  background: var(--green);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.nav {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.logo {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 1.35rem;
+  color: #fff;
+  text-decoration: none;
+}
+.nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.nav a.link {
+  color: #e9efe9;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+}
+.nav a.link:hover { background: rgba(255,255,255,0.12); }
+.nav a.link.active { background: var(--accent); color: #fff; }
+
+/* ===== Page layout ===== */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 20px 64px;
+}
+.lead { font-size: 1.15rem; color: var(--muted); max-width: 640px; }
+
+.section { margin-top: 48px; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px;
+}
+
+/* ===== Home ===== */
+.hero {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+.hero .tag {
+  display: inline-block;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+.hero-box {
+  background: var(--green);
+  color: #e9efe9;
+  border-radius: 18px;
+  padding: 28px;
+}
+.hero-box h3 { color: #fff; }
+.hero-box ul { margin: 0; padding-left: 18px; }
+
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.btn {
+  display: inline-block;
+  padding: 11px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  border: 2px solid var(--green);
+}
+.btn.primary { background: var(--green); color: #fff; }
+.btn.secondary { color: var(--green); }
+
+/* ===== About ===== */
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.facts .card h3 { margin-bottom: 4px; }
+
+/* ===== Projects ===== */
+.projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.project img {
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  margin-bottom: 16px;
+}
+.project .label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+.project p { margin: 0 0 8px; }
+
+/* ===== CV ===== */
+.cv-block { margin-bottom: 32px; }
+.cv-item {
+  border-left: 3px solid var(--accent);
+  padding: 2px 0 2px 16px;
+  margin-bottom: 18px;
+}
+.cv-item .when { color: var(--muted); font-size: 0.92rem; }
+.skills { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+.skills li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 14px;
+  font-size: 0.95rem;
+}
+
+/* ===== Footer ===== */
+footer {
+  border-top: 1px solid var(--line);
+  text-align: center;
+  padding: 24px 20px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* ===== Phone screens ===== */
+@media (max-width: 720px) {
+  body { font-size: 16px; }
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.5rem; }
+  main { padding: 32px 16px 48px; }
+  .hero, .projects, .facts { grid-template-columns: 1fr; }
+  .nav { justify-content: center; }
+  .nav ul { justify-content: center; }
+}
